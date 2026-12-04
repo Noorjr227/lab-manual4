@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int x = -3, y = 0, z = 0;
+
+    x < 0 ? y = 10 : z = 20;
+    cout << "?: -> y=" << y << " z=" << z << endl;
+
+    y = 0; z = 0;
+    if (x < 0)
+        y = 10;
+    else
+        z = 20;
+    cout << "if/else -> y=" << y << " z=" << z << endl;
+    
+    return 0;
+}
